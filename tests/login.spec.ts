@@ -7,7 +7,7 @@ test('Verify login with standard user', async ({ page }) => {
   await page.getByRole('button',{name:'Login'}).click();
   await expect(page.getByText('Products', { exact: true })).toBeVisible();
   await page.getByTestId('add-to-cart-sauce-labs-backpack').click();
-  await expect(page.getByTestId('shopping-cart-link')).toHaveText('1');
+  await expect(page.getByTestId('shopping-cart-badge')).toHaveText('1');
   const products = page.locator('.inventory_item'); //.inventory_item is the  css class used by each product container , page.locator() finds all matching elements.,products stores the locator representing the matching product containers.
   const backpack = products.filter({
   hasText: 'Sauce Labs Backpack'
