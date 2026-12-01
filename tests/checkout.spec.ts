@@ -17,3 +17,4 @@
     await page.getByRole('button',{name:'Finish'}).click();
     await expect(page.getByText('Thank you for your order!')).toBeVisible();
     });
+
