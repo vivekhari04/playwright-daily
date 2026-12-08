@@ -4,8 +4,12 @@ class LoginPage {
 private usernameInput: Locator;
 private passwordInput: Locator;
 private loginButton: Locator;
-  constructor(private page: Page) {
-    // Define your locators here
+  constructor(private page: Page) {//Declare a private property called page.
+    //Receive a parameter called page 
+     //Assign the received parameter to the class property using this.page = page.
+    //TypeScript does all three things automatically.
+  //This feature is called a parameter property.
+     // Define your locators here
     this.usernameInput= page.getByPlaceholder('username');
     this.passwordInput = page.getByPlaceholder('password');
     this.loginButton = page.getByRole('button',{name:'Login'});
