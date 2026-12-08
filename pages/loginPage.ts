@@ -17,6 +17,7 @@ private loginButton: Locator;
   await this.loginButton.click();
     
   }
+  
 }
 
 export default LoginPage;
