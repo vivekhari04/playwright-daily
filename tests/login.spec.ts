@@ -1,10 +1,11 @@
 import { test, expect } from '@playwright/test';
 import LoginPage from '../pages/loginPage';
+import { users } from '../data/users';
 
 test('Verify login with standard user', async ({ page }) => {
   const loginPage= new  LoginPage(page)
   await page.goto('/');
-  await loginPage.login('standard_user','secret_sauce');
+  await loginPage.login(users.validUser.username,users.validUser.password);
   //await page.getByPlaceholder('username').fill('standard_user');
   //await page.getByPlaceholder('password').fill('secret_sauce');
   //await page.getByRole('button',{name:'Login'}).click();
