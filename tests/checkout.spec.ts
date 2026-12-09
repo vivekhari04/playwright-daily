@@ -9,7 +9,7 @@ import { CheckoutPage } from '../pages/checkoutPage';
    const loginPage= new  LoginPage(page);
    const cartPage = new CartPage(page);
    const checkoutPage = new CheckoutPage(page);
-    await page.goto('https://www.saucedemo.com/');
+    await page.goto('/');
     await loginPage.login('standard_user','secret_sauce');
     //await page.getByPlaceholder('username').fill('standard_user');
    // await page.getByPlaceholder('password').fill('secret_sauce');
