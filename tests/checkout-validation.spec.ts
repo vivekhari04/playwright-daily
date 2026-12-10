@@ -4,7 +4,7 @@ import { users } from '../data/users';
     test('Verify complete checkout flow', async ({ page }) => {
         const loginPage= new  LoginPage(page)
     await page.goto('/');
-    await loginPage.login(users.validUser.username,users.validUser.password);
+    await loginPage.login(users[0].username, users[0].password);
     //await page.getByPlaceholder('username').fill('standard_user');
     //await page.getByPlaceholder('password').fill('secret_sauce');
    // await page.getByRole('button',{name:'Login'}).click();
